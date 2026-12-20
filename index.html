@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8f3df">
+<title>Blissful Kitchen | Homemade with Love</title>
+<style>
+:root{--cream:#fbf7e8;--paper:#fffdf4;--green:#294b2c;--green2:#54764a;--red:#a93636;--gold:#d7bd72;--ink:#29291f;--line:#d9d0a9;--pink:#f8e5df}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink);line-height:1.5}
+header{background:rgba(255,253,244,.96);border-bottom:1px solid var(--line);padding:16px 5%;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;color:var(--green);font-family:Georgia,serif;font-size:clamp(25px,4vw,38px);font-weight:bold}
+.brand-mark{font-size:35px;color:var(--red)}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{color:var(--green);font-weight:bold;text-decoration:none}
+nav a:hover{text-decoration:underline;color:var(--red)}
+.hero{text-align:center;padding:54px 18px 38px;position:relative;overflow:hidden;background:linear-gradient(180deg,#fffbed,#f8f1d8)}
+.hero:before,.hero:after{content:"🌿";position:absolute;font-size:clamp(45px,8vw,90px);top:12px;opacity:.8}
+.hero:before{left:3%}.hero:after{right:3%;transform:scaleX(-1)}
+.hero h1{font: bold clamp(38px,7vw,68px) Georgia,serif;color:var(--green);margin:10px 0}
+.tagline{font-style:italic;font-size:clamp(16px,2.4vw,22px);color:#3c4934}
+.hero-note{display:inline-block;margin:23px auto 0;padding:10px 18px;border-radius:22px;background:#f5edc9;border:1px solid var(--gold);font-weight:bold}
+main{max-width:1250px;margin:auto;padding:25px 22px 60px}
+.section-heading{text-align:center;color:var(--green);font: bold 34px Georgia,serif;margin:22px 0 8px}
+.section-sub{text-align:center;margin:0 auto 25px;color:#62614e}
+.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.menu-card{background:var(--paper);border:1.5px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 3px 12px #5a4b1910}
+.card-head{padding:11px 15px;background:var(--green);color:white;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.card-head.red{background:var(--red)}
+.card-head h3{font: bold 20px Georgia,serif}
+.card-head small{white-space:nowrap;background:#fff8dc;color:#333;padding:4px 8px;border-radius:8px;font-weight:bold}
+.items{padding:14px 18px 17px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px 12px}
+.items span:nth-child(2n){color:#6a6a55;font-size:13px;text-align:right}
+.item{padding:3px 0;border-bottom:1px dashed #e7dfc4}
+.full-card{grid-column:1/-1}
+.note{background:#f8edc9;border:1px solid var(--gold);border-radius:15px;padding:16px 18px;text-align:center;margin:25px auto;max-width:900px}
+.note strong{color:var(--red)}
+.special{background:var(--pink)}
+.simple-list{padding:15px 22px 18px}
+.simple-list p{padding:4px 0}
+.about{margin-top:34px;text-align:center;padding:35px 18px;background:#f1efd9;border:1px solid var(--line);border-radius:18px}
+.about h2{font: bold 30px Georgia,serif;color:var(--green);margin-bottom:10px}
+.about p{max-width:720px;margin:auto}
+footer{text-align:center;background:var(--green);color:#fff9e8;padding:25px 15px}
+footer strong{font: bold 23px Georgia,serif}
+@media(max-width:760px){.menu-grid{grid-template-columns:1fr}.full-card{grid-column:auto}header{justify-content:center;text-align:center}nav{justify-content:center}.hero:before,.hero:after{font-size:38px;top:5px}.hero{padding-top:65px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="brand-mark">♡</span> Blissful Kitchen</div>
+  <nav><a href="#home">Home</a><a href="#menu">Our Menu</a><a href="#about">About Us</a><a href="#contact">Contact</a></nav>
+</header>
+<section class="hero" id="home">
+  <h1>Blissful Kitchen</h1>
+  <p class="tagline">Homemade with Love&nbsp; • &nbsp;Fresh&nbsp; • &nbsp;Authentic&nbsp; • &nbsp;Delicious</p>
+  <div class="hero-note">🌿 Most dishes can be prepared Jain upon request — please inquire when ordering! 🌿</div>
+</section>
+<main>
+<section id="menu">
+<h2 class="section-heading">Our Homemade Menu</h2>
+<p class="section-sub">Fresh, comforting Indian favorites made with care.</p>
+<div class="menu-grid">
+<article class="menu-card"><div class="card-head"><h3>Breakfast &amp; Snacks</h3><small>16 oz | 32 oz</small></div><div class="items">
+<span class="item">Sabudana Khichdi</span><span>Ask for price</span><span class="item">Poha / Pohe</span><span>Ask for price</span><span class="item">Thalipith</span><span>Ask for price</span><span class="item">Batata Vada</span><span>Ask for price</span><span class="item">Bombay Style Plain Sandwich</span><span>Ask for price</span><span class="item">Bombay Style Grilled Sandwich</span><span>Ask for price</span>
+</div></article>
+<article class="menu-card"><div class="card-head red"><h3>Misal &amp; Specialties</h3><small>16 oz | 32 oz</small></div><div class="items">
+<span class="item">Misal Pav</span><span>Ask for price</span><span class="item">Dabeli</span><span>Ask for price</span><span class="item">Dahi Vada (2 pcs)</span><span>Ask for price</span>
+</div></article>
+<article class="menu-card"><div class="card-head red"><h3>Indian Curries &amp; Sabjis</h3><small>16 oz | 32 oz</small></div><div class="items">
+<span class="item">Pav Bhaji</span><span>Ask for price</span><span class="item">Chole Curry</span><span>Ask for price</span><span class="item">Rajma Curry</span><span>Ask for price</span><span class="item">Dry Potato Sabji</span><span>Ask for price</span><span class="item">Tindora / Tondli Nu Shaak</span><span>Ask for price</span><span class="item">Aloo Mutter</span><span>Ask for price</span><span class="item">Black-Eyed Beans (Chavali)</span><span>Ask for price</span><span class="item">Black Chana Curry</span><span>Ask for price</span><span class="item">Paneer Butter Masala</span><span>Ask for price</span><span class="item">Mutter Paneer</span><span>Ask for price</span><span class="item">Methi Malai Matar</span><span>Ask for price</span><span class="item">Bhindi (Lady Finger) Curry</span><span>Ask for price</span><span class="item">Aloo Gobi Sabji</span><span>Ask for price</span><span class="item">Aloo Broccoli Sabji</span><span>Ask for price</span>
+</div></article>
+<article class="menu-card"><div class="card-head"><h3>Biryani, Pulav &amp; Rice Dishes</h3><small>16 oz | 32 oz</small></div><div class="items">
+<span class="item">Veg Biryani</span><span>Ask for price</span><span class="item">Veg Pulav</span><span>Ask for price</span><span class="item">Masala Khichdi</span><span>Ask for price</span><span class="item">Masale Bhaat</span><span>Ask for price</span><span class="item">Dal Khichdi</span><span>Ask for price</span>
+</div></article>
+<article class="menu-card"><div class="card-head"><h3>Dal Specialties</h3><small>16 oz | 32 oz</small></div><div class="items">
+<span class="item">Dal Tadka</span><span>Ask for price</span><span class="item">Spinach Dal</span><span>Ask for price</span><span class="item">Maharashtrian Dal (Goda Masala)</span><span>Ask for price</span><span class="item">Gujarati Khatti Meethi Dal</span><span>Ask for price</span>
+</div></article>
+<article class="menu-card"><div class="card-head"><h3>Rotis &amp; Indian Breads</h3></div><div class="simple-list">
+<p>• Gujarati-Style Fulka Roti</p><p>• Maharashtrian-Style Ghadichya Polya</p><p>• Regular Chapati / Roti</p><p>• Ragi Roti</p><p>• Gluten-Free Roti</p><p><strong>Please ask for pricing &amp; availability.</strong></p>
+</div></article>
+<article class="menu-card"><div class="card-head red"><h3>Fasting Specials (Upvas Menu)</h3><small>16 oz | 32 oz</small></div><div class="items">
+<span class="item">Bhagar (Samo Rice)</span><span>Ask for price</span><span class="item">Shengdanyachi Amti</span><span>Ask for price</span><span class="item">Sweet Potato Sabji (Ratalyachi Bhaji)</span><span>Ask for price</span><span class="item">Fasting-Style Potato Sabji</span><span>Ask for price</span>
+</div></article>
+<article class="menu-card"><div class="card-head red"><h3>South Indian Specials</h3><small>Price on request</small></div><div class="simple-list"><p>• Plain Dosa with Sambhar</p><p>• Masala Dosa with Sambhar</p><p>• Idli Sambhar (4 idlis)</p></div></article>
+<article class="menu-card"><div class="card-head"><h3>Bombay Style Sandwiches</h3><small>Price on request</small></div><div class="simple-list"><p>• Plain Sandwich</p><p>• Grilled Sandwich</p></div></article>
+<article class="menu-card"><div class="card-head red"><h3>Winter Special — Hot &amp; Healthy Soups</h3><small>16 oz | 32 oz</small></div><div class="items">
+<span class="item">Moringa Soup</span><span>Ask for price</span><span class="item">Lemon Coriander Soup</span><span>Ask for price</span><span class="item">Tomato Soup</span><span>Ask for price</span><span class="item">Sweet Corn Soup</span><span>Ask for price</span>
+</div></article>
+<article class="menu-card special full-card"><div class="card-head"><h3>Fresh Homemade Specials</h3><small>16 oz | 32 oz</small></div><div class="simple-list"><p>• Fresh Homemade Yogurt (Dahi)</p><p>• Fresh Dosa Batter</p><p><strong>Please ask for pricing and availability.</strong></p></div></article>
+</div>
+<div class="note">📣 Fresh batches of homemade yogurt and dosa batter will be announced at least 2 days in advance so you can plan and place your orders.</div>
+</section>
+<section class="about" id="about"><h2>Homemade with Love</h2><p>Thank you for supporting our small homemade kitchen! We prepare food with care and are happy to answer questions about ingredients, Jain preparation, pricing, and availability.</p></section>
+</main>
+<footer id="contact"><strong>Blissful Kitchen</strong><p>Homemade with Love • Fresh • Authentic • Delicious</p><p>Thank you for supporting our small homemade kitchen! ♡</p></footer>
+</body>
+</html>
